@@ -1,174 +1,120 @@
-\# TijaraCore – Smart Business API
+﻿<div align="center">
 
+# TijaraCore
 
+### Smart Business Management API
 
-An ASP.NET Core Web API for smart business and product management, designed as a foundation for a future commercial SaaS platform.
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge)
+![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL_Server-2025-CC2927?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-OpenAPI-85EA2D?style=for-the-badge)
 
+**A foundation for intelligent business management.**
 
+[Live API Documentation](http://tijaracore.runasp.net/swagger/index.html)
 
-\## Technologies
+</div>
 
+---
 
+## Overview
 
-\- ASP.NET Core 10
+TijaraCore is an ASP.NET Core Web API designed for product
+management and secure user authentication, with future
+expansion into a comprehensive business management platform.
 
-\- C# and .NET 10
+## Technologies
 
-\- Entity Framework Core 10
+- ASP.NET Core 10
+- C# and .NET 10
+- Entity Framework Core 10
+- Microsoft SQL Server
+- ASP.NET Core Identity
+- JWT Bearer Authentication
+- Swagger / OpenAPI
+- MonsterASP.NET Hosting
 
-\- Microsoft SQL Server
+## Authentication API
 
-\- ASP.NET Core Identity
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/Auth/register` | Register user |
+| POST | `/api/Auth/login` | Login and generate JWT |
+| GET | `/api/Auth/me` | Current user information |
 
-\- JWT Bearer Authentication
+## Products API
 
-\- Swagger / OpenAPI 3.0
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/Products` | Get all products |
+| GET | `/api/Products/{id}` | Get product by ID |
+| POST | `/api/Products` | Create product |
+| PUT | `/api/Products/{id}` | Update product |
+| DELETE | `/api/Products/{id}` | Delete product |
 
-\- MonsterASP.NET Cloud Hosting
+## Security
 
+- ASP.NET Core Identity
+- JWT authentication
+- Protected API endpoints
+- Password validation
+- Environment variables
+- User Secrets
 
+Production credentials must never be committed to GitHub.
 
-\## Features
+## Getting Started
 
+Requires .NET 10 SDK and SQL Server.
 
+Configure the database connection and JWT settings using
+User Secrets or environment variables before running.
 
-\- User registration and login
+```bash
+dotnet restore
+dotnet build
+dotnet run --project TestAPI3
+```
 
-\- JWT token generation and validation
+Apply the existing EF Core migrations to your local database.
 
-\- Protected API endpoints
+## Development Roadmap
 
-\- Product management
+- [x] ASP.NET Core Web API
+- [x] Identity and JWT
+- [x] Product CRUD
+- [x] SQL Server database
+- [x] Swagger documentation
+- [x] Cloud deployment
+- [ ] Production HTTPS verification
+- [ ] Cloud authentication and CRUD verification
+- [ ] Inventory management
+- [ ] Sales and purchases
+- [ ] Point of Sale (POS)
+- [ ] Accounting system
+- [ ] Customer and supplier management
+- [ ] Business analytics
+- [ ] Flutter mobile and web applications
+- [ ] SaaS subscriptions
 
-\- CRUD operations
-
-\- Database migrations
-
-\- Swagger API documentation
-
-\- Environment-based configuration
-
-
-
-\## Authentication Endpoints
-
-
-
-| Method | Endpoint |
-
-|---|---|
-
-| POST | /api/Auth/register |
-
-| POST | /api/Auth/login |
-
-| GET | /api/Auth/me |
-
-
-
-\## Product Endpoints
-
-
-
-| Method | Endpoint |
-
-|---|---|
-
-| GET | /api/Products |
-
-| GET | /api/Products/{id} |
-
-| POST | /api/Products |
-
-| PUT | /api/Products/{id} |
-
-| DELETE | /api/Products/{id} |
-
-
-
-\## Online API Documentation
-
-
+## Live Deployment
 
 http://tijaracore.runasp.net/swagger/index.html
 
+HTTPS activation is pending verification.
+Do not send credentials or tokens over HTTP.
 
+## Developer
 
-HTTPS activation is pending verification. Do not submit credentials or authentication tokens over HTTP.
+**Osama Ali Al-Qudsi**
 
+TijaraCore | Smart Business Management Platform
 
+---
 
-\## Getting Started
+<div align="center">
 
+**TijaraCore 2026 — Version 1.0.0**
 
-
-1\. Install the .NET 10 SDK and SQL Server.
-
-2\. Clone this repository.
-
-3\. Configure the database connection and JWT settings using User Secrets or environment variables.
-
-4\. Restore NuGet packages using `dotnet restore`.
-
-5\. Apply Entity Framework database migrations.
-
-6\. Start the application using `dotnet run`.
-
-7\. Open Swagger using the local application URL.
-
-
-
-\## Security
-
-
-
-Sensitive credentials and production secrets must not be committed to this repository.
-
-
-
-\## Future Development
-
-
-
-\- Inventory management
-
-\- Sales and purchases
-
-\- Point of Sale (POS)
-
-\- Accounting and financial management
-
-\- Customer and supplier management
-
-\- Multi-branch management
-
-\- Business analytics
-
-\- Flutter mobile and web applications
-
-\- SaaS subscription management
-
-
-
-\## Project Status
-
-
-
-Version: 1.0.0
-
-
-
-Local authentication and CRUD tests completed. Cloud deployment completed. Secure HTTPS access and end-to-end cloud database testing are pending.
-
-
-
-\## Developer
-
-
-
-Osama Ali Al-Qudsi
-
-
-
-TijaraCore Smart Business Management Platform.
-
+</div>
